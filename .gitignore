@@ -1,0 +1,85 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.envrc
+.pgpass
+pgpass.conf
+.npmrc
+.netrc
+.pypirc
+.aws/
+secrets/
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Django generated files and local uploads
+staticfiles/
+/backend/media/
+/backend/uploads/
+/backend/config/local_settings.py
+
+# Local databases, exports and backups
+.pg-check/
+pgdata/
+*.sqlite3
+*.sqlite3-*
+*.dump
+*.backup
+*.sql.gz
+backups/
+/backend/exports/
+
+# Frontend dependencies, build output and caches
+node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+.vite/
+.vite-temp/
+.eslintcache
+.prettier-cache
+/frontend/AGENTS.md
+
+# Test reports, browser state and temporary runs
+.test-*
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+playwright-report/
+**/playwright/.auth/
+test-results/
+blob-report/
+
+# Logs, editor files and OS metadata
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.idea/
+**/.vscode/*
+!**/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+Desktop.ini

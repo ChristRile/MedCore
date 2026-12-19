@@ -1,0 +1,48 @@
+@import "../theme/base.css";
+@import "./Auth/auth.css";
+@import "./Workspace/workspace.css";
+@media (max-width: 800px) {
+  .auth,
+  .workspace {
+    display: block;
+  }
+  .intro,
+  footer,
+  .identity,
+  .workspace small,
+  .crumb {
+    display: none;
+  }
+  .auth aside,
+  .workspace aside {
+    padding: 18px 20px;
+  }
+  .workspace aside {
+    height: auto;
+    position: static;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  nav a {
+    min-height: 44px;
+    margin: 0;
+    gap: 8px;
+  }
+  header {
+    padding: 8px;
+    gap: 6px;
+    justify-content: flex-end;
+  }
+  .workspace main {
+    padding: 32px 20px;
+  }
+  .auth main {
+    padding: 24px 14px;
+  }
+  .auth section {
+    padding: 22px 18px;
+  }
+}

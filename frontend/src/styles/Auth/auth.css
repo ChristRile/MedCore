@@ -1,0 +1,89 @@
+.intro strong {
+  display: block;
+  font-weight: 600;
+  font-size: clamp(26px, 2.36vw, 38px);
+  max-width: 360px;
+}
+.intro p {
+  color: #d1dfe6;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 295px;
+  margin: 0;
+}
+footer {
+  font-size: 12px;
+  color: #afcbd7;
+}
+footer div {
+  padding: 14px 16px;
+  background: #264658;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  color: #dae5eb;
+  font-size: 13px;
+}
+footer b,
+.notice b {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+footer b {
+  color: white;
+}
+.auth main {
+  display: grid;
+  place-items: center;
+  padding: 40px 22px;
+}
+.auth section {
+  width: min(100%, 472px);
+  background: white;
+  padding: 30px;
+  border: 1px solid #d7e2e9;
+  border-radius: 8px;
+}
+
+.auth section h1 + p {
+  font-size: 14px;
+  color: #586e83;
+  margin: 16px 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #cddbe5;
+}
+.notice {
+  font-size: 13px;
+  padding: 12px;
+  background: #fff2d8;
+  border-radius: 5px;
+  margin-bottom: 22px;
+}
+.notice b {
+  color: #904500;
+}
+.restricted {
+  background: #fce7e8;
+}
+.restricted b {
+  color: #a32334;
+}
+.forgot {
+  justify-self: end;
+  margin-top: -9px;
+}
+
+.switch {
+  justify-content: center;
+  border-top: 1px solid #dbe4ea;
+  margin-top: 24px;
+  padding: 20px 0 6px;
+  font-size: 14px;
+}
+form + p {
+  margin: 20px 0;
+  text-align: center;
+}
+[role="alert"] {
+  color: #a32334;
+}

@@ -1,0 +1,85 @@
+.workspace {
+  grid-template-columns: 220px minmax(0, 1fr);
+}
+.workspace aside {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: auto;
+  padding: 15px 16px;
+}
+
+.workspace small {
+  font-size: 10px;
+  margin: 3px 0;
+}
+.identity {
+  margin: 9px 0 24px;
+  text-transform: capitalize;
+  font-size: 14px;
+}
+nav a {
+  color: #d6e2e8;
+  padding: 7px 10px;
+  min-height: 34px;
+  font-size: 13px;
+  font-weight: 400;
+  border-radius: 5px;
+  margin-bottom: 6px;
+}
+nav svg {
+  display: none;
+}
+nav a:hover,
+nav .active {
+  background: #264658;
+  color: white;
+  text-decoration: none;
+}
+nav .active {
+  font-weight: 600;
+}
+nav .active:after {
+  content: "";
+  background: #53d7cb;
+  width: 5px;
+  height: 5px;
+  margin-left: auto;
+  border-radius: 50%;
+}
+header {
+  background: white;
+  min-height: 62px;
+  padding: 8px 20px;
+  position: sticky;
+  top: 0;
+  font-size: 13px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+header b {
+  overflow-wrap: anywhere;
+}
+.crumb {
+  color: #465e75;
+  margin-right: auto;
+}
+time {
+  color: #586e83;
+}
+
+.workspace main {
+  padding: 24px;
+}
+.workspace h1 {
+  font-size: 27px;
+}
+.workspace p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+@media (max-width: 960px) {
+  time {
+    display: none;
+  }
+}
